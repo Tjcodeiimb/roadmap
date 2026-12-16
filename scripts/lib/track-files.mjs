@@ -40,4 +40,5 @@ export const TRACK_FILES = [
   'personal_branding.json',
   'restructuring.json',
   'bankruptcy_law.json',
+  'marine_intelligence.json',
 ];
